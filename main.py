@@ -1,6 +1,8 @@
+# Office one-liner: write one office joke to entry.txt
+# Recorded revision: keep the same joke
 import os
 
-output_dir = os.getenv('MAKEFUN_OUTPUT_DIR', '/output')
+output_dir = os.environ.get('MAKEFUN_OUTPUT_DIR', '/output')
 
 if not os.path.exists(output_dir):
     os.makedirs(output_dir)
