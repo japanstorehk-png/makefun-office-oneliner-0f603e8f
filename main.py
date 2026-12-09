@@ -1,5 +1,5 @@
-# Office one-liner: write one office joke to entry.txt
-# Recorded revision: keep the same joke
+# Office one-liner: generate an office joke and save it to entry.txt
+# Revision note: joke content remains unchanged
 import os
 
 output_dir = os.environ.get('MAKEFUN_OUTPUT_DIR', '/output')
